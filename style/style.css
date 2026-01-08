@@ -1,0 +1,33 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+
+body{
+    background-color: bisque;
+}
+h1{
+    text-align: center;
+    margin: 50px;
+}
+
+#palya{
+    max-width: 1000px;
+    margin:0 auto;
+}
+
+.sor{
+    display: flex;
+    justify-content: center;
+}
+
+.cella{
+    width: 100px;
+    height: 100px;
+    background-color: yellow;
+    border: 1px solid black;
+    /* background-image: url('../img/1.png'); */
+    background-size: cover;
+}
