@@ -31,3 +31,16 @@ h1{
     /* background-image: url('../img/1.png'); */
     background-size: cover;
 }
+
+.szurke{
+    filter:grayscale(1)
+}
+
+#uzenet{
+    margin: 50px;
+    text-align: center;
+}
+h3{
+    padding: 20px;
+    text-align: center;
+}
